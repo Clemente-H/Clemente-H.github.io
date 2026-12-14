@@ -20,7 +20,7 @@ export function Header() {
         <nav className="flex items-center justify-between">
           <Link
             to="/"
-            className="font-mono text-red-900 dark:text-red-400 hover:text-red-700 dark:hover:text-red-300 transition-colors"
+            className="font-mono text-yellow-800 dark:text-yellow-400 hover:text-yellow-700 dark:hover:text-yellow-300 transition-colors"
           >
             clemente-h.dev
           </Link>
@@ -30,7 +30,7 @@ export function Header() {
               <li>
                 <button
                   onClick={() => scrollToSection('bio')}
-                  className="text-stone-600 dark:text-stone-400 hover:text-red-900 dark:hover:text-red-400 transition-colors"
+                  className="text-stone-600 dark:text-stone-400 hover:text-yellow-800 dark:hover:text-yellow-400 transition-colors"
                 >
                   Bio
                 </button>
@@ -38,7 +38,7 @@ export function Header() {
               <li>
                 <button
                   onClick={() => scrollToSection('experience')}
-                  className="text-stone-600 dark:text-stone-400 hover:text-red-900 dark:hover:text-red-400 transition-colors"
+                  className="text-stone-600 dark:text-stone-400 hover:text-yellow-800 dark:hover:text-yellow-400 transition-colors"
                 >
                   Experience
                 </button>
@@ -46,7 +46,7 @@ export function Header() {
               <li>
                 <Link
                   to="/projects"
-                  className="text-stone-600 dark:text-stone-400 hover:text-red-900 dark:hover:text-red-400 transition-colors"
+                  className="text-stone-600 dark:text-stone-400 hover:text-yellow-800 dark:hover:text-yellow-400 transition-colors"
                 >
                   Projects
                 </Link>
@@ -54,7 +54,7 @@ export function Header() {
               <li>
                 <Link
                   to="/teaching"
-                  className="text-stone-600 dark:text-stone-400 hover:text-red-900 dark:hover:text-red-400 transition-colors"
+                  className="text-stone-600 dark:text-stone-400 hover:text-yellow-800 dark:hover:text-yellow-400 transition-colors"
                 >
                   Teaching
                 </Link>
@@ -62,7 +62,7 @@ export function Header() {
               <li>
                 <button
                   onClick={() => scrollToSection('contact')}
-                  className="text-stone-600 dark:text-stone-400 hover:text-red-900 dark:hover:text-red-400 transition-colors"
+                  className="text-stone-600 dark:text-stone-400 hover:text-yellow-800 dark:hover:text-yellow-400 transition-colors"
                 >
                   Contact
                 </button>

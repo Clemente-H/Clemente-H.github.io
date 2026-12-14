@@ -59,14 +59,14 @@ export function TeachingPage() {
     <div className="min-h-screen bg-neutral-50 dark:bg-stone-900">
       <Header />
 
-      <section className="pt-32 pb-20 px-6 bg-gradient-to-br from-stone-50 via-red-50/30 to-stone-50 dark:from-stone-900 dark:via-stone-900 dark:to-stone-950">
+      <section className="pt-32 pb-20 px-6 bg-gradient-to-br from-stone-50 via-yellow-50/30 to-stone-50 dark:from-stone-900 dark:via-stone-900 dark:to-stone-950">
         <div className="max-w-5xl mx-auto">
           <div className="mb-16">
-            <h1 className="text-red-900 dark:text-red-400 text-4xl md:text-5xl mb-6">Teaching</h1>
-            <div className="h-1 w-12 bg-red-900 dark:bg-red-500 mb-8"></div>
+            <h1 className="text-yellow-800 dark:text-yellow-400 text-4xl md:text-5xl mb-6">Teaching</h1>
+            <div className="h-1 w-12 bg-yellow-800 dark:bg-yellow-500 mb-8"></div>
             <div className="max-w-3xl space-y-4 text-stone-600 dark:text-stone-400">
               <p>
-                Generative AI & LLMs course taught with <a href="https://github.com/valbarriere" target="_blank" rel="noopener noreferrer" className="text-red-900 dark:text-red-400 hover:underline">Valentin Barriere</a> at Universidad de Chile.
+                Generative AI & LLMs course taught with <a href="https://github.com/valbarriere" target="_blank" rel="noopener noreferrer" className="text-yellow-800 dark:text-yellow-400 hover:underline">Valentin Barriere</a> at Universidad de Chile.
               </p>
               <p>
                 This comprehensive course covers the latest developments in AI generative models,
@@ -80,7 +80,7 @@ export function TeachingPage() {
             {classes.map((classItem, index) => (
               <div
                 key={index}
-                className="bg-white dark:bg-stone-900 border-l-4 border-red-900 dark:border-red-500 hover:border-red-700 dark:hover:border-red-400 transition-all duration-200"
+                className="bg-white dark:bg-stone-900 border-l-4 border-yellow-800 dark:border-yellow-500 hover:border-yellow-700 dark:hover:border-yellow-400 transition-all duration-200"
               >
                 <div className="p-6">
                   <div className="flex items-start justify-between gap-4 mb-3">
@@ -89,7 +89,7 @@ export function TeachingPage() {
                         <h3 className="text-stone-900 dark:text-stone-100 text-xl font-semibold">
                           {classItem.title}
                         </h3>
-                        <span className="px-2 py-1 text-xs font-mono bg-red-900 dark:bg-red-500 text-white rounded">
+                        <span className="px-2 py-1 text-xs font-mono bg-yellow-800 dark:bg-yellow-500 text-white rounded">
                           {classItem.category}
                         </span>
                       </div>
@@ -104,7 +104,7 @@ export function TeachingPage() {
                       href={classItem.slides}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono bg-stone-100 dark:bg-stone-800 text-stone-900 dark:text-stone-100 hover:bg-red-900 hover:text-white dark:hover:bg-red-500 transition-colors rounded"
+                      className="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono bg-stone-100 dark:bg-stone-800 text-stone-900 dark:text-stone-100 hover:bg-yellow-800 hover:text-white dark:hover:bg-yellow-500 transition-colors rounded"
                     >
                       <FileText className="w-4 h-4" />
                       Slides
@@ -113,7 +113,7 @@ export function TeachingPage() {
                       href={classItem.colab}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono bg-stone-100 dark:bg-stone-800 text-stone-900 dark:text-stone-100 hover:bg-red-900 hover:text-white dark:hover:bg-red-500 transition-colors rounded"
+                      className="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono bg-stone-100 dark:bg-stone-800 text-stone-900 dark:text-stone-100 hover:bg-yellow-800 hover:text-white dark:hover:bg-yellow-500 transition-colors rounded"
                     >
                       <Code className="w-4 h-4" />
                       Tutorial
@@ -129,7 +129,7 @@ export function TeachingPage() {
               href="https://github.com/valbarriere/CC6XXX-Generative-AI"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 font-mono text-sm text-red-900 dark:text-red-400 hover:text-red-700 dark:hover:text-red-300 transition-colors"
+              className="inline-flex items-center gap-2 font-mono text-sm text-yellow-800 dark:text-yellow-400 hover:text-yellow-700 dark:hover:text-yellow-300 transition-colors"
             >
               View Full Course Repository →
             </a>

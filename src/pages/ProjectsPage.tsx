@@ -9,8 +9,8 @@ export function ProjectsPage() {
       <main className="pt-24 pb-0">
         <div className="max-w-4xl mx-auto px-6 py-16">
           <div className="mb-16">
-            <h1 className="text-red-900 dark:text-red-400 mb-6">Projects</h1>
-            <div className="h-1 w-12 bg-red-900 dark:bg-red-500 mb-6"></div>
+            <h1 className="text-yellow-800 dark:text-yellow-400 mb-6">Projects</h1>
+            <div className="h-1 w-12 bg-yellow-800 dark:bg-yellow-500 mb-6"></div>
             <p className="text-stone-600 dark:text-stone-400 font-mono text-sm">
               A collection of things I've built — hackathons, side projects, research, and coursework.
             </p>
@@ -20,7 +20,7 @@ export function ProjectsPage() {
             {projectCategories.map((category) => (
               <div key={category.id}>
                 <div className="flex items-center gap-4 mb-10">
-                  <span className="font-mono text-xs text-red-900 dark:text-red-400 uppercase tracking-widest">
+                  <span className="font-mono text-xs text-yellow-800 dark:text-yellow-400 uppercase tracking-widest">
                     {category.title}
                   </span>
                   <div className="flex-1 h-px bg-stone-200 dark:bg-stone-800"></div>
@@ -30,7 +30,7 @@ export function ProjectsPage() {
                   {category.projects.map((project, index) => (
                     <div
                       key={index}
-                      className="border-l-2 border-red-900 dark:border-red-500 pl-8 hover:border-red-700 dark:hover:border-red-400 transition-colors"
+                      className="border-l-2 border-yellow-800 dark:border-yellow-500 pl-8 hover:border-yellow-700 dark:hover:border-yellow-400 transition-colors"
                     >
                       <div className="flex items-baseline gap-4 mb-2">
                         <h3 className="text-stone-900 dark:text-stone-100">{project.name}</h3>
@@ -59,7 +59,7 @@ export function ProjectsPage() {
                               href={link.url}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="font-mono text-xs text-red-900 dark:text-red-400 hover:text-red-700 dark:hover:text-red-300 transition-colors"
+                              className="font-mono text-xs text-yellow-800 dark:text-yellow-400 hover:text-yellow-700 dark:hover:text-yellow-300 transition-colors"
                             >
                               {link.label} →
                             </a>

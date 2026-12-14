@@ -10,15 +10,15 @@ export function Projects() {
     <section id="projects" className="py-32 px-6 bg-neutral-50 dark:bg-stone-950">
       <div className="max-w-4xl mx-auto">
         <div className="mb-12">
-          <h2 className="text-red-900 dark:text-red-400 mb-6">Selected Projects</h2>
-          <div className="h-1 w-12 bg-red-900 dark:bg-red-500"></div>
+          <h2 className="text-yellow-800 dark:text-yellow-400 mb-6">Selected Projects</h2>
+          <div className="h-1 w-12 bg-yellow-800 dark:bg-yellow-500"></div>
         </div>
 
         <div className="space-y-12">
           {featured.map((project, index) => (
             <div
               key={index}
-              className="border-l-2 border-red-900 dark:border-red-500 pl-8 hover:border-red-700 dark:hover:border-red-400 transition-colors"
+              className="border-l-2 border-yellow-800 dark:border-yellow-500 pl-8 hover:border-yellow-700 dark:hover:border-yellow-400 transition-colors"
             >
               <div className="flex items-baseline gap-4 mb-2">
                 <h3 className="text-stone-900 dark:text-stone-100">{project.name}</h3>
@@ -38,7 +38,7 @@ export function Projects() {
                       href={link.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-mono text-xs text-red-900 dark:text-red-400 hover:text-red-700 dark:hover:text-red-300 transition-colors"
+                      className="font-mono text-xs text-yellow-800 dark:text-yellow-400 hover:text-yellow-700 dark:hover:text-yellow-300 transition-colors"
                     >
                       {link.label} →
                     </a>
@@ -52,7 +52,7 @@ export function Projects() {
         <div className="mt-12 text-center">
           <Link
             to="/projects"
-            className="inline-flex items-center gap-2 px-6 py-3 font-mono text-sm bg-red-900 dark:bg-red-500 text-white hover:bg-red-700 dark:hover:bg-red-400 transition-colors rounded"
+            className="inline-flex items-center gap-2 px-6 py-3 font-mono text-sm bg-yellow-800 dark:bg-yellow-500 text-white hover:bg-yellow-700 dark:hover:bg-yellow-400 transition-colors rounded"
           >
             You can find all my projects HERE →
           </Link>

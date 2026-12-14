@@ -49,21 +49,21 @@ export function Experience() {
     <section id="experience" className="py-32 px-6 bg-white dark:bg-stone-900">
       <div className="max-w-4xl mx-auto">
         <div className="mb-16">
-          <h2 className="text-red-900 dark:text-red-400 mb-6">Experience</h2>
-          <div className="h-1 w-12 bg-red-900 dark:bg-red-500"></div>
+          <h2 className="text-yellow-800 dark:text-yellow-400 mb-6">Experience</h2>
+          <div className="h-1 w-12 bg-yellow-800 dark:bg-yellow-500"></div>
         </div>
 
         <div className="space-y-12 mb-20">
           {experiences.map((exp, index) => (
             <div key={index} className="relative pl-8 border-l-2 border-stone-200 dark:border-stone-700">
-              <div className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-red-900 dark:bg-red-500"></div>
+              <div className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-yellow-800 dark:bg-yellow-500"></div>
 
               <div className="space-y-2">
                 <div className="flex items-baseline justify-between gap-4">
                   <h3 className="text-stone-900 dark:text-stone-100">{exp.role}</h3>
                   <span className="font-mono text-sm text-stone-500 dark:text-stone-400 whitespace-nowrap">{exp.period}</span>
                 </div>
-                <div className="font-mono text-sm text-red-900 dark:text-red-400">{exp.company}</div>
+                <div className="font-mono text-sm text-yellow-800 dark:text-yellow-400">{exp.company}</div>
                 <p className="text-stone-600 dark:text-stone-400">{exp.description}</p>
                 <div className="flex flex-wrap gap-2 pt-2">
                   {exp.skills.map((skill, skillIndex) => (
@@ -81,15 +81,15 @@ export function Experience() {
         </div>
 
         <div className="mb-12">
-          <h3 className="text-red-900 dark:text-red-400 mb-6">Teaching & Community</h3>
-          <div className="h-1 w-12 bg-red-900 dark:bg-red-500"></div>
+          <h3 className="text-yellow-800 dark:text-yellow-400 mb-6">Teaching & Community</h3>
+          <div className="h-1 w-12 bg-yellow-800 dark:bg-yellow-500"></div>
         </div>
 
         <div className="space-y-8">
           {teaching.map((item, index) => (
             <div key={index} className="border-l-2 border-stone-200 dark:border-stone-700 pl-8">
               <h4 className="text-stone-900 dark:text-stone-100 mb-1">{item.title}</h4>
-              <div className="font-mono text-sm text-red-900 dark:text-red-400 mb-2">{item.organization}</div>
+              <div className="font-mono text-sm text-yellow-800 dark:text-yellow-400 mb-2">{item.organization}</div>
               <p className="text-stone-600 dark:text-stone-400">{item.description}</p>
             </div>
           ))}
@@ -98,7 +98,7 @@ export function Experience() {
         <div className="mt-12 text-center">
           <Link
             to="/teaching"
-            className="inline-flex items-center gap-2 px-6 py-3 font-mono text-sm bg-red-900 dark:bg-red-500 text-white hover:bg-red-700 dark:hover:bg-red-400 transition-colors rounded"
+            className="inline-flex items-center gap-2 px-6 py-3 font-mono text-sm bg-yellow-800 dark:bg-yellow-500 text-white hover:bg-yellow-700 dark:hover:bg-yellow-400 transition-colors rounded"
           >
             You can find the slides HERE →
           </Link>
